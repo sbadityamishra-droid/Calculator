@@ -1,0 +1,102 @@
+body{
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  height: 100vh;
+}
+.calc
+{
+    height: 800px;
+    width: 600px;
+
+    border-radius: 10px;
+
+}
+.display
+{
+    height:200px;
+    min-width: 590px;
+    background-color: rgb(36, 177, 177);
+    margin:0px;
+    border-radius:10px;
+
+    border-width: 5px;
+    border-style: solid;
+    font-size: 80px;
+
+    display: flex;
+    justify-content:right ;
+    align-items: center;
+     inline-size: 150px;
+  overflow: hidden;
+    
+}
+.buttons
+{
+    height:580px;
+    background-color: rgb(208, 161, 122);
+    margin:5px;
+    margin-top: 10px;
+    border-radius:10px;
+    display: grid;
+      grid-template-columns: repeat(4, 1fr); 
+  /* Rows will be at least 100px tall, but grow to fit extra content */
+  grid-auto-rows: minmax(100px, auto); 
+}
+
+.buttons div {
+  
+
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  height: 120px;
+  width: 145px;
+  margin-top:5px;
+    margin-left: 1px;
+  border-radius: 10px;
+  font-size: 30px;
+  box-shadow: 0px 8px 0px 0px #d5cfc9; 
+  transition: all 0.1s ease;
+}
+
+
+.buttons div:active {
+  transform: translateY(6px);
+  box-shadow: 0px 2px 0px 0px #1d4ed8;
+}
+
+
+
+
+body{
+    background:#111827;
+}
+
+.calc{
+    background:#1f2937;
+}
+
+.display{
+    background:#0f172a;
+    color:#f8fafc;
+    border:4px solid #334155;
+}
+
+.buttons{
+    background:#1f2937;
+}
+
+.buttons div{
+    background:#374151;
+    color:#f8fafc;
+    box-shadow:0px 8px 0px #4a5b74;
+}
+
+.buttons div:hover{
+    background:#4b5563;
+}
+
+.buttons div:active{
+    box-shadow:0px 2px 0px #1f2937;
+}
